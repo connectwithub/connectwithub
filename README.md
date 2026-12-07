@@ -28,8 +28,11 @@ From 2020 to 2023 I was a full-stack contractor at vcraftlabs. I have also consu
 
 ## Open source
 
+Myna is my open-source TypeScript toolkit for the WhatsApp Cloud API.
+
 | Project | What it is |
 |---|---|
+| [Myna](https://github.com/connectwithub/myna)<br>TypeScript, Node.js | A TypeScript toolkit for the WhatsApp Cloud API: a typed client, webhooks with a simulator, a BullMQ campaign sender and an MCP server. |
 | [GharBench](https://github.com/connectwithub/gharbench)<br>TypeScript, Node.js | A benchmark for LLM sales agents in WhatsApp real-estate chats, with a validated buyer simulator, deterministic checks and LLM-as-judge gates. |
 | [loopkeeper](https://github.com/connectwithub/loopkeeper)<br>TypeScript, Node.js | Claude Code plugins that keep the agent on a plan: stages, approval gates and a file budget, all enforced by hooks. |
 
