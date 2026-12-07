@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 400" width="1600" height="400" role="img" aria-labelledby="title desc">
+  <title id="title">Udbhav Bharti</title>
+  <desc id="desc">Hands-on CTO, WhatsApp Cloud API and LLM evaluation, with a small message-flow diagram.</desc>
+  <rect width="1600" height="400" fill="#0d1117"/>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="100" y="208" font-size="112" font-weight="700" fill="#f0f6fc">Udbhav Bharti</text>
+    <text x="104" y="278" font-size="34" fill="#9198a1">Hands-on CTO · WhatsApp Cloud API · LLM evaluation</text>
+  </g>
+  <g fill="none" stroke-width="3" stroke-linecap="round">
+    <g stroke="#2e5f9e">
+      <path d="M1280 200 H1316"/>
+      <path d="M1388 200 C1410 200 1406 140 1428 140"/>
+      <path d="M1388 200 C1410 200 1406 260 1428 260"/>
+      <path d="M1492 140 C1514 140 1510 200 1528 200"/>
+      <path d="M1492 260 C1514 260 1510 200 1528 200"/>
+    </g>
+    <g stroke="#4493f8" fill="#172840">
+      <rect x="1316" y="180" width="72" height="40" rx="20"/>
+      <rect x="1428" y="120" width="64" height="40" rx="20"/>
+      <rect x="1428" y="240" width="64" height="40" rx="20"/>
+      <circle cx="1540" cy="200" r="12" fill="#0d1117"/>
+    </g>
+    <g stroke="#346cb4" stroke-width="4">
+      <path d="M1336 200 H1368"/>
+      <path d="M1446 140 H1474"/>
+      <path d="M1446 260 H1474"/>
+    </g>
+  </g>
+  <circle cx="1268" cy="200" r="12" fill="#4493f8"/>
+</svg>
